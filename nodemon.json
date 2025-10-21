@@ -1,0 +1,6 @@
+{
+ "_comment": "- watch relance automatiquement le programme à chaque fois qu'un fichier contenu dans le dossier précisé est modifié. - ext sert à préciser les extensions de fichier à surveiller. - exec sert à dire au programme la commande à exécuter à chaque modification",
+ "watch": ["src"],
+ "ext": "ts",
+ "exec": "ts-node -r dotenv/config src/index.ts"
+}
