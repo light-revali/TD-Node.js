@@ -53,6 +53,8 @@ Ce projet est le travail réalisé à la suite d'un TD présentant node.js et la
 10. Pour effacer un utilisateur de la base données, changez le type de requête en requête ```DELETE```, puis modifiez l'URL en rajoutant un ```/``` suivi de l'identifiant de l'utilisateur que vous souhaitez supprimer, puis cliquez sur ```Send``` :
 <img width="1742" height="278" alt="image" src="https://github.com/user-attachments/assets/46c07c6d-9acd-4b5e-b960-1582058b66b6" />
 
+
+11. Enfin, si vous avez terminé, pour éteindre le serveur, faites ```CTRL + C``` dans l'invite de commande Windows et entrez ```O``` pour confirmer.
 ---
 
 ## Arborescence
